@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Madhusudan K S</h1>
-<h3 align="center">🚀 Software Engineer | Full-Stack | React - Java - SQL</h3>
+<h3 align="center">🚀 Software Engineer | Full-Stack | Ai - React - Java - SQL</h3>
 
 Portfolio(devspace): https://madhusudan-ks.pages.dev
 
